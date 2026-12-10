@@ -1,23 +1,35 @@
+
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>截图打开微信App</title>
+
+  <title>微信二维码名片｜扫码添加</title>
+  <meta name="description" content="微信二维码名片，长按或截图保存二维码，打开微信扫一扫即可添加。">
+
+  <!-- 网页分享卡片信息 -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="微信二维码名片｜扫码添加">
+  <meta property="og:description" content="长按或截图保存二维码，打开微信扫一扫即可添加。">
+  <meta property="og:image" content="https://arry12345.github.io/cover.png">
+  <meta property="og:url" content="https://arry12345.github.io/">
+
+  <meta name="twitter:card" content="summary_large_image">
+
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
 
-    html, body {
-      height: 100%;
-    }
-
     body {
+      min-height: 100vh;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      background: #ffffff;
-      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      padding: 24px;
+      background: #fff;
+      font-family: -apple-system, BlinkMacSystemFont,
+        "PingFang SC", "Microsoft YaHei", sans-serif;
     }
 
     .qr {
@@ -32,16 +44,18 @@
     .tip {
       margin-top: 24px;
       color: #ff0000;
-      font-size: 20px;
+      font-size: 18px;
       font-weight: 600;
-      letter-spacing: 1px;
+      line-height: 1.8;
       text-align: center;
     }
   </style>
 </head>
 <body>
-  <!-- 把下面的 src 换成你自己的微信二维码图片地址 -->
-  <img class="qr" src="1.png" alt="微信二维码">
-  <p class="tip">截图打开微信App<br/>点击右上角+号进行扫一扫添加</p>
+  <img class="qr" src="./1.png" alt="微信二维码">
+  <p class="tip">
+    截图打开微信App<br>
+    点击右上角 + 号进行扫一扫添加
+  </p>
 </body>
 </html>

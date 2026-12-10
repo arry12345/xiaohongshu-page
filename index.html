@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>截图打开微信App</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html, body {
+      height: 100%;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #ffffff;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+
+    .qr {
+      width: 280px;
+      height: 280px;
+      object-fit: contain;
+      border: 1px solid #eee;
+      border-radius: 12px;
+      padding: 8px;
+    }
+
+    .tip {
+      margin-top: 24px;
+      color: #ff0000;
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <!-- 把下面的 src 换成你自己的微信二维码图片地址 -->
+  <img class="qr" src="1.png" alt="微信二维码">
+  <p class="tip">截图打开微信App<br/>点击右上角+号进行扫一扫添加</p>
+</body>
+</html>
